@@ -1,0 +1,313 @@
+{
+    "activeFile": "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHome.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#Lava": {
+            "scaleInDock": 1.9485
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Cliff_Tile.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Eldermoor City.tmx": {
+            "scale": 1.67,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 279.6407185628743,
+                "y": 291.3173652694611
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Fences.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Oak_Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Oak_Tree_Small.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Outdoor.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Path_Tile.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/Water_Tile.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/bridge.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/city.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Eldermoor/fence.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Fences.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/First Boss/Boss_Dead.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640,
+                "y": 378.5
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/First Boss/SnowVillage.tmx": {
+            "scale": 1.146,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 338.13263525305416,
+                "y": 227.3123909249564
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/First Boss/SnowVillage.tmx#Ice": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/DesertTilemapBlankBackground.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/Doors_windows_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/Ice.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHome.tmx": {
+            "scale": 1.34,
+            "selectedLayer": 8,
+            "viewCenter": {
+                "x": 333.20895522388054,
+                "y": 224.2537313432836
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHouse.tmx": {
+            "scale": 2.06,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 341.747572815534,
+                "y": 200.72815533980582
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHouse.tmx#exterior": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/Lava.tsx": {
+            "scaleInDock": 3.5948
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/Smoke_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/Trees_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/bird_fly_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/bird_jump_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/cat_animation.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/decora.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/exterior.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/ground_grass_details.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/house_details.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Oak_Tree.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Oak_Tree_Small.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Path_Tile.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/Boss.tmx": {
+            "scale": 1.4553,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 319.86531986531986,
+                "y": 192.0566206280492
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/Desert.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/DesertMaze.tmx": {
+            "scale": 1.2254,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.30357434307166,
+                "y": 192.182144605843
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/sand.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Water_Tile.tsx": {
+            "scaleInDock": 1
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/untitled.tmx": {
+            "scale": 1.5085,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 295.9893934371893,
+                "y": 302.61849519390125
+            }
+        },
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/untitled.tmx#Bridge_Wood": {
+            "scaleInDock": 1
+        },
+        "Boss.tmx": {
+            "expandedObjectLayers": [
+                4,
+                3
+            ],
+            "scale": 0.8419,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 320.10927663618014,
+                "y": 191.82800807696879
+            }
+        },
+        "Entry.tmx": {
+            "expandedObjectLayers": [
+                4,
+                6,
+                9,
+                7
+            ],
+            "scale": 1.1616,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 319.81749311294766,
+                "y": 187.2417355371901
+            }
+        },
+        "Entry.tmx#Lava": {
+            "scaleInDock": 1.9485
+        },
+        "Lava.tsx": {
+            "scaleInDock": 1.6911
+        },
+        "PreRoom.tmx": {
+            "expandedObjectLayers": [
+                4,
+                6,
+                5
+            ],
+            "scale": 0.8662,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 320.36481182175015,
+                "y": 192.21888709305014
+            }
+        },
+        "Room1.tmx": {
+            "expandedObjectLayers": [
+                4,
+                5
+            ],
+            "scale": 1.0115,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 319.8220464656451,
+                "y": 192.28868017795355
+            }
+        },
+        "Room2.tmx": {
+            "expandedObjectLayers": [
+                8,
+                6,
+                5,
+                3,
+                7
+            ],
+            "scale": 0.9214,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 319.62231387019756,
+                "y": 191.5563273279792
+            }
+        },
+        "Room3.tmx": {
+            "expandedObjectLayers": [
+                6,
+                3
+            ],
+            "scale": 1.0456,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 319.9120122417751,
+                "y": 191.75592960979338
+            }
+        },
+        "Room4.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5
+            ],
+            "scale": 1.042,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 320.0575815738963,
+                "y": 192.41842610364682
+            }
+        }
+    },
+    "last.externalTilesetPath": "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Third Boss",
+    "last.imagePath": "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Third Boss/Top Down Lava Tileset 16x16 Free/FREE TILESET FILES",
+    "map.height": 24,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 40,
+    "openFiles": [
+        "Entry.tmx",
+        "Room1.tmx",
+        "PreRoom.tmx",
+        "Room3.tmx",
+        "Room2.tmx",
+        "Room4.tmx",
+        "Boss.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/DesertMaze.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/Boss.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHome.tmx"
+    ],
+    "project": "untitled.tiled-project",
+    "recentFiles": [
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHome.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/Boss.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Second Boss/DesertMaze.tmx",
+        "Boss.tmx",
+        "Room4.tmx",
+        "Room2.tmx",
+        "Room3.tmx",
+        "PreRoom.tmx",
+        "Room1.tmx",
+        "Entry.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/First Boss/Boss_Dead.tmx",
+        "/Users/milanli/PyCharmMiscProject/ICS4U/Real Major 2/Maps/Home/IroHouse.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

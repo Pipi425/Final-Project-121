@@ -1,0 +1,30 @@
+Lesson Learned:
+
+This is the second time I do project with pygame,
+the first time was a summative for Grade 12 computer science class.
+Even I knew how to make prototype of a game and how to set frams, etc,
+I still developed more skills such as making AI logic and animation for enemies,
+making interative NPCs with unique dialogs, and a save system and more.
+In the future, I will apply the knowledge I learned from this project to many others,
+and make more interesting programs!
+
+
+Opportunities:
+
+There are a lot of codes logic that could be improved,
+one of it is scene structures.
+Main.py repeats map rendering, collision setup,
+and inventory input across rooms.
+Start by extracting common map-loading and collision setup from Room1–`Room4`.
+Then use Tiled object layers to define exits and spawn points so a new room needs fewer hard-coded coordinates.
+There are also other problems like the storyline was not very clear,
+some of the sound effects are crashed due to too many layers on top of each other,
+and music files are too big due to I can't do a repeat system so every music are 10 minutes long.
+
+
+Wins:
+
+It might be odd to say, but my most proud achievements are the music that are made by me.
+I start to compose music since grade 10 and music is my greatest hobby ever.
+My ideal plan for future is becoming a game programmer and mainly focuses on the music making part.
+Therefore, my most proud achievement are the music I made and how I made them as a part of the game.

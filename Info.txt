@@ -1,30 +1,29 @@
-Lesson Learned:
+### Lessons Learned
 
-This is the second time I do project with pygame,
-the first time was a summative for Grade 12 computer science class.
-Even I knew how to make prototype of a game and how to set frams, etc,
-I still developed more skills such as making AI logic and animation for enemies,
-making interative NPCs with unique dialogs, and a save system and more.
-In the future, I will apply the knowledge I learned from this project to many others,
-and make more interesting programs!
+This was my second project using Pygame.
+My first was a final project for my Grade 12 computer science class,
+where I learned how to build a basic game prototype and set its frame rate.
+In this project, I built on those skills by programming enemy AI,
+creating enemy animations, writing unique dialogue for interactive NPCs,
+and building a save system.
+I’m looking forward to applying what I learned to future projects and using it to create more ambitious games.
 
+### Opportunities for Improvement
 
-Opportunities:
+One area I would improve is how the game’s scenes are organized.
+`Main.py` repeats map rendering, collision setup, and inventory input handling across several rooms.
+I would start by sharing the map-loading and collision setup code across `Room1` through `Room4`.
+I would also use Tiled object layers to define exits and spawn points so that adding a room requires fewer hard-coded coordinates.
 
-There are a lot of codes logic that could be improved,
-one of it is scene structures.
-Main.py repeats map rendering, collision setup,
-and inventory input across rooms.
-Start by extracting common map-loading and collision setup from Room1–`Room4`.
-Then use Tiled object layers to define exits and spawn points so a new room needs fewer hard-coded coordinates.
-There are also other problems like the storyline was not very clear,
-some of the sound effects are crashed due to too many layers on top of each other,
-and music files are too big due to I can't do a repeat system so every music are 10 minutes long.
+I would also make the storyline easier to follow by introducing key plot details earlier in the game.
+For the audio, I would limit how many sound effects can play at once,
+since overlapping effects sometimes caused playback problems.
+I would also create shorter music tracks that loop in-game to reduce the file size.
+Some of the current tracks are about ten minutes long because I extended them to keep the music playing.
 
+### Wins
 
-Wins:
-
-It might be odd to say, but my most proud achievements are the music that are made by me.
-I start to compose music since grade 10 and music is my greatest hobby ever.
-My ideal plan for future is becoming a game programmer and mainly focuses on the music making part.
-Therefore, my most proud achievement are the music I made and how I made them as a part of the game.
+The part of this project I’m most proud of is the music I composed for it.
+I’ve been composing since Grade 10, and music is my favorite hobby.
+My long-term goal is to become a game programmer while continuing to focus on composing music for games.
+Creating an original soundtrack and hearing it play in a game I helped build was the most rewarding part of this project.
